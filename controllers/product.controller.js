@@ -116,6 +116,7 @@ const listProducts = async (req, res) => {
             success: false,
             message: error.message
         })
+    
     }
 }
 
